@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 app_name = "voice_lms"
 app_title = "Voice LMS"
 app_publisher = "Kudah Ndhlovu"
@@ -21,7 +23,7 @@ app_license = "mit"
 # 	}
 # ]
 
-# Includes in <head>
+# Includes in <head>web_include_js
 # ------------------
 
 # include js, css files in header of desk.html
@@ -30,7 +32,7 @@ app_license = "mit"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/voice_lms/css/voice_lms.css"
-# web_include_js = "/assets/voice_lms/js/voice_lms.js"
+web_include_js = [ "public/js/lms_voice_overrides.js"]
 
 # include custom scss in every website theme (without file extension ".scss")
 # website_theme_scss = "voice_lms/public/scss/website"
